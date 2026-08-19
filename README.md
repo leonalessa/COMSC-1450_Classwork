@@ -1,1 +1,1 @@
-# COMSC-1450_Classwork
+print("welcome to the Python class")
