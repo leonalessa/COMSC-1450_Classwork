@@ -1,0 +1,26 @@
+import math 
+x1=3
+y1=5
+x2=7
+y2=8
+#print(math.sqrt(math.power(x2-x1,2)+math.power(y2-y1,2))
+print(math.pow(3,2))
+print(math.pow(8,7))
+ output:
+9.0
+128.0
+
+input:
+import math
+x=int(input("Enter an angle in degrees: "))
+conv= math.radians(x)
+print(math.sin(conv))
+print(math.cos(conv))
+
+output:
+Enter an angle in degrees: 30
+0.49999999999999994
+0.8660254037844387
+
+lab 6:
+
