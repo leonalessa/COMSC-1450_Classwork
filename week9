@@ -1,0 +1,313 @@
+'''
+import tkinter as tk
+
+def welcome():
+    l3.config(text="welcome"+e1.get()""e2.get())
+root= tk.Tk()
+
+def evaluate_grade():
+    x=int(e2.get())
+    if x>=60:
+        l3.config(text="passed"+" "+e1.get)
+    else:
+        l3.config(text="failed"+" "+e1.get)
+
+root=tk.Tk()
+root.title("Greeting")
+root.geometry("400x500")
+root.config(bg="purple")
+
+l1=tk.Label(root,text="Course name:",bg="purple",fg="black",font=("times new roman",14))
+l1.grid(row=0,column=0,padx=20)
+e1=tk.Entry(root)
+e1.grid(row=0,column=1,padx=20)
+
+l2=tk.Label(root,text="Score:",bg="purple",fg="black",font=("times new roman",14))
+l2.grid(row=1,column=0,padx=20, pady=20)
+e2=tk.Entry(root)
+e2.grid(row=1,column=1,padx=20,pady=20)
+b=tk.Button(root,text="ok",command=evaluate_grade)
+b.grid(row=2,column=0,padx=20,pady=20,columnspan=2)
+
+l3=tk.Label(root,background="purple",fg="black",font=("times new roman",14))
+l3.grid(row=3,column=0,columnspan=2)
+
+root.mainloop()
+
+
+import tkinter as tk
+
+def convert():
+    x=float(e1.get())
+    euro=x*0.92
+    l3.config(text=f"Amount in EUR:{e}")
+
+root=tk.Tk()
+root.title("currency enxchange converter")
+root.geometry("400x250")
+root.config(bg="lightblue")
+
+l1=tk.Label(root,text="USD:",bg="lightblue",fg="black",font=("times new roman",14))
+l1.grid(row=0,column=0,padx=20)
+e1=tk.Entry(root)
+e1.grid(row=0,column=1,padx=20)
+
+l2=tk.Label(root,text="Result label",bg="lightblue",fg="black",font=("times new roman",14))
+l2.grid(row=1,column=0,padx=20, pady=20)
+e2=tk.Entry(root)
+e2.grid(row=1,column=1,padx=20,pady=20)
+
+
+
+b=tk.Button(root,text="convert",command=currency exchange converter)
+b.grid(row=2,column=0,padx=20,pady=20,columnspan=2)
+
+
+
+root.mainloop()
+
+import tkinter as tk
+
+def on_click():
+    x="you have picked"
+    if cv.get()==1:
+        x=x+"python"
+    if cv1.get()==1:
+        x=x+"Java"
+    if cv2.get()==1:
+        x=x+"C++" 
+    l2.config(text=x)
+
+root=tk.Tk()
+root.title("GUI")
+root.geometry("400x400")
+
+l1=tk.Label(root,text="Pick a course")
+l1.pack()
+
+cv=tk.IntVar()
+cv1=tk.Checkbutton(root, text="Python", variable=cv)
+cv2=tk.IntVar()
+cb1=tk.Checkbutton(root,text="python", variable=cv1)
+cb1.pack()
+
+cb2=tk.Checkbutton(root, text="Java", variable=cv1)
+cb2.pack()
+
+cb3=tk.Checkbutton(root, text="OK", command=on_click)
+cb3.pack()
+b=tk.Button(root, text="ok", command=on_click)
+b.pack()
+root.mainloop()
+
+#lab9
+
+import tkinter as tk
+
+def on_click():
+    x="you have picked"
+    if cv.get()==1:
+        x=x+"vegitarian"
+    if cv1.get()==1:
+        x=x+"nut-free"
+    if cv2.get()==1:
+        x=x+"gluten free" 
+    l2.config(text=x)
+
+root=tk.Tk()
+root.title("select your dietary preferences")
+root.geometry("400x400")
+
+l1=tk.Label(root,text="select your dietary preferences")
+l1.pack()
+
+cv=tk.IntVar()
+cv1=tk.Checkbutton(root, text="vegitarian", variable=cv)
+cv2=tk.IntVar()
+cb1=tk.Checkbutton(root,text="nut-free", variable=cv1)
+cb1.pack()
+
+cb2=tk.Checkbutton(root, text="gluten free", variable=cv1)
+cb2.pack()
+
+cb3=tk.Checkbutton(root, text="vegitarian", command=on_click)
+cb3.pack()
+b=tk.Button(root, text="submit", command=on_click)
+b.pack()
+root.mainloop()
+
+import tkinter as tk
+
+def on_click():
+    x=float(e.get().strip())
+    if r.get()=="EURO":
+        result=x*0.92
+    elif r.get()=="CAD":
+        reslut= x*0.52
+    elif r.get()=="AUD":
+        result=x*0.62
+    l2.config(text=reslut)
+
+root=tk.Tk()
+root.title=("GUI")
+root.geometry("400x400")
+
+l1=tk.Label(root, text="pick a currency")
+l1.pack()
+
+e=tk.Entry(root)
+e.pack()
+r=tk.StringVar()
+
+rb1=tk.Radiobutton(root, text="EURO", variable=r, value="EURO")
+rb1.pack()
+rb2=tk.Radiobutton(root, text="CAD", variable=r, value="CAD")
+rb2.pack()
+rb3=tk.Radiobutton(root, text="AUD", variable=r, value="AUD")
+rb3.pack()
+
+b=tk.Button(root, text="submit", command=on_click)
+b.pack()
+
+l2= tk.Label(root)
+l2.pack()
+root.mainloop()
+'''
+'''
+import tkinter as tk
+from tkinter import messagebox
+
+def on_click():
+    if e.get().strip()=="":
+        messagebox.showwarning("error", "please enter a vlue")
+    else:
+        
+        x=float(e.get())
+        if r.get()=="Standard":
+            result=x+5
+        elif r.get()=="Express":
+            reslut= x+15
+        elif r.get()=="Overnight":
+            result=x+30
+            
+        l2.config(text=5)
+
+root=tk.Tk()
+root.title=("Shipping methods")
+root.geometry("400x400")
+
+l1=tk.Label(root, text="pick a currency")
+l1.pack()
+
+e=tk.Entry(root)
+e.pack()
+r=tk.StringVar()
+
+rb1=tk.Radiobutton(root, text="Standard", variable=r, value="Standard")
+rb1.pack()
+rb2=tk.Radiobutton(root, text="Express", variable=r, value="Express")
+rb2.pack()
+rb3=tk.Radiobutton(root, text="Overnight", variable=r, value="Overnight")
+rb3.pack()
+
+b=tk.Button(root, text="calculate total", command=on_click)
+b.pack()
+
+l2= tk.Label(root)
+l2.pack()
+root.mainloop()
+'''
+'''
+try:
+    x=int(input("Enter a number: "))
+    y=12/x
+    x2=[1,2,3]
+    print(x2)
+except ValueError as e:
+    print("invalid value")
+except ZeroDivisionError as e:
+    print("Can't divide by zero")
+    print(e)
+except Exception as e:
+    print(e)
+print("UST")
+'''
+'''
+try:
+    x = int(input("Enter your age: "))
+    if x <= 0:
+        raise ValueError("Enter a valid age")
+except ValueError as e:
+    print(e)
+else:
+    print("Your age is", x)
+'''
+'''
+try:
+    f=open ("data.txt","r")
+    total=0
+    for i in f:
+        total += int(i)
+except FileNotFoundError as e:
+    print(e)
+else:
+
+finally:
+    f.close()
+'''
+#lab 10
+'''
+while True:
+    try:
+        x=int(input("Enter a numerator:"))
+        y=int(input("enter a denominator (b):"))
+        z=x/y
+    except ValueError:
+        print("please enter a valid number: ")
+    except ZeroDivisionError:
+        print("cannot divide by 0")
+    else:
+        print(y)
+        break
+'''
+'''
+x= ["Laptop","Headphones","Backpack","Water Bottle"]
+try:
+   index=int(input("Enter the index of the item you want to view: "))
+   print("Item:", cart[x]) 
+except ValueError:
+   print("Enter a valid number for index: ")
+except IndexError:
+   print("enter a number that is within the range")
+except Exception as e:
+   print(e)
+'''
+'''
+account_balance = 500
+
+try:
+    withdrawal = int(input("Enter withdrawal amount: "))
+
+    if withdrawal <= 0:
+        raise ValueError("Withdrawal must be greater than $0.")
+    if withdrawl > account_balance:
+        raise ValueError("Insufficient funds avaliable")
+except ValueError as e:
+    print(e)
+else:
+    account_balance-=withdrawal
+    print(f"successful transaction, New balance:{"account_balance"}")
+    '''
+try:
+    files=open(C:\Users\aglya\OneDrive\Documents\COMSc 1450\COMSC-1450_Classwork\week 1\week10.pyt\grades.txt,r)
+    total=0
+    for i in f:
+        total+=int(i)
+except FileNotFoundError:
+    print("No file found")
+except ValueError:
+    print("Warning data corruption")
+else:
+    print(total)
+finally:
+    f.close()
